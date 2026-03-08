@@ -32,8 +32,7 @@ public class App {
         	System.out.println("Great study habit!");
     	} else {
         	System.out.println("Try to spend more time practising.");
-    	}
- 
+	    	}
     	for (int i = 1; i <= 3; i++) {
         	System.out.println("Keep learning Java!");
     	}
